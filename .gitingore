@@ -1,0 +1,30 @@
+# Build outputs
+Debug/
+Release/
+build/
+
+# Object and dependency files
+*.o
+*.d
+*.su
+*.cyclo
+*.map
+*.list
+*.elf
+*.bin
+*.hex
+*.axf
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE/user local files
+.settings/
+*.launch
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

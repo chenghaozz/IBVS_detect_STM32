@@ -1,0 +1,11 @@
+../Core/Src/gimbal_servo.c:28:14:clampf_local	3
+../Core/Src/gimbal_servo.c:35:14:absf_local	2
+../Core/Src/gimbal_servo.c:40:17:map_angle_to_pulse	1
+../Core/Src/gimbal_servo.c:52:13:set_yaw_angle	6
+../Core/Src/gimbal_servo.c:70:13:set_pitch_angle	6
+../Core/Src/gimbal_servo.c:88:6:gimbal_servo_init	2
+../Core/Src/gimbal_servo.c:111:6:gimbal_servo_set_angles	1
+../Core/Src/gimbal_servo.c:117:6:gimbal_servo_update_filtered	2
+../Core/Src/gimbal_servo.c:139:6:gimbal_servo_reset_filter	1
+../Core/Src/gimbal_servo.c:146:7:gimbal_servo_get_yaw	1
+../Core/Src/gimbal_servo.c:151:7:gimbal_servo_get_pitch	1
